@@ -78,13 +78,13 @@ Built a **Supply Chain Performance Dashboard** with:
 ## 📷 Screenshots
 
 **Country vs. Shipments**
-![Country vs Shipments](./Delivery_Trend_Over_Time.png)
+![Country vs Shipments](./Delivery%20Trend%20Over%20Time.png)
 
 **Shipment Mode Distribution**
-![Shipment Mode Distribution](./Shipment_Mode_Distribution.png)
+![Shipment Mode Distribution](./Shipment%20Mode%20Distribution.png)
 
 **Power BI Dashboard**
-![Supply Chain Performance Dashboard](./Supply_Chain_Performance_Dashboard.png)
+![Supply Chain Performance Dashboard](./Supply%20Chain%20Performance%20Dashboard.png)
 
 > Note: Update the image filenames/paths above once uploaded to GitHub (use `%20` in place of spaces if filenames contain spaces, to avoid broken image links).
 
